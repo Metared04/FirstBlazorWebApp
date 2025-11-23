@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\04's MobilePC\\source\\repos\\BlazorWebApp\\FirstBlazorWebApp\\FirstWebApp\\obj\\Debug\\net9.0-android\\scopedcss\\bundle\\FirstWebApp.styles.css",
+      "PackagePath": "staticwebassets\\FirstWebApp.styles.css"
+    },
+    {
+      "Id": "C:\\Users\\04's MobilePC\\source\\repos\\BlazorWebApp\\FirstBlazorWebApp\\FirstWebApp\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\04's MobilePC\\source\\repos\\BlazorWebApp\\FirstBlazorWebApp\\FirstWebApp\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\04's MobilePC\\source\\repos\\BlazorWebApp\\FirstBlazorWebApp\\FirstWebApp\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\04's MobilePC\\source\\repos\\BlazorWebApp\\FirstBlazorWebApp\\FirstWebApp\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.FirstWebApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.FirstWebApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.build.FirstWebApp.props",
+      "PackagePath": "build\\FirstWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildMultiTargeting.FirstWebApp.props",
+      "PackagePath": "buildMultiTargeting\\FirstWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildTransitive.FirstWebApp.props",
+      "PackagePath": "buildTransitive\\FirstWebApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

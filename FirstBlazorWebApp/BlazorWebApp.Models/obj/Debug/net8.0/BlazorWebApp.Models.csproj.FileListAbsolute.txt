@@ -1,0 +1,11 @@
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Models\bin\Debug\net8.0\BlazorWebApp.Models.deps.json
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Models\bin\Debug\net8.0\BlazorWebApp.Models.dll
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Models\bin\Debug\net8.0\BlazorWebApp.Models.pdb
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Models\obj\Debug\net8.0\BlazorWebApp.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Models\obj\Debug\net8.0\BlazorWebApp.Models.AssemblyInfoInputs.cache
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Models\obj\Debug\net8.0\BlazorWebApp.Models.AssemblyInfo.cs
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Models\obj\Debug\net8.0\BlazorWebApp.Models.csproj.CoreCompileInputs.cache
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Models\obj\Debug\net8.0\BlazorWebApp.Models.dll
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Models\obj\Debug\net8.0\refint\BlazorWebApp.Models.dll
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Models\obj\Debug\net8.0\BlazorWebApp.Models.pdb
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Models\obj\Debug\net8.0\ref\BlazorWebApp.Models.dll

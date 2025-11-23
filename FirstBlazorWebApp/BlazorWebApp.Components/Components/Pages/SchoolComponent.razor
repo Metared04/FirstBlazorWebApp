@@ -1,0 +1,38 @@
+﻿@inject ISchoolService SchoolService
+
+<h3>Liste des ecoles</h3>
+
+@if (schools == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Nom de l'ecole</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var school in schools)
+            {
+                <tr>
+                    <td>@school.Name</td>
+                    <td>@school.Description</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private IEnumerable<School>? schools;
+
+    //Services apres
+    protected override async Task OnInitializedAsync()
+    {
+        schools = await SchoolService.GetAllAsync();
+    }
+}

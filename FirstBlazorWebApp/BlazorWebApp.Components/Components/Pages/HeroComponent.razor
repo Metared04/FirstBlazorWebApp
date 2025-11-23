@@ -1,0 +1,38 @@
+﻿@inject IHeroService HeroService
+
+<h3>Listes des heros</h3>
+
+@if (heroes == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Nom du heros</th>
+                <th>Titre</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var hero in heroes)
+            {
+                <tr>
+                    <td>@hero.Name</td>
+                    <td>@hero.Title</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private IEnumerable<Hero>? heroes;
+
+    //Services apres
+    protected override async Task OnInitializedAsync()
+    {
+        heroes = await HeroService.GetAllAsync();
+    }
+}

@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\04's MobilePC\\source\\repos\\BlazorWebApp\\FirstBlazorWebApp\\FirstBlazorApp\\obj\\Debug\\net9.0-ios\\iossimulator-x64\\scopedcss\\bundle\\FirstBlazorApp.styles.css",
+      "PackagePath": "staticwebassets\\FirstBlazorApp.styles.css"
+    },
+    {
+      "Id": "C:\\Users\\04's MobilePC\\source\\repos\\BlazorWebApp\\FirstBlazorWebApp\\FirstBlazorApp\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\04's MobilePC\\source\\repos\\BlazorWebApp\\FirstBlazorWebApp\\FirstBlazorApp\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\04's MobilePC\\source\\repos\\BlazorWebApp\\FirstBlazorWebApp\\FirstBlazorApp\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\04's MobilePC\\source\\repos\\BlazorWebApp\\FirstBlazorWebApp\\FirstBlazorApp\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.FirstBlazorApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.FirstBlazorApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.build.FirstBlazorApp.props",
+      "PackagePath": "build\\FirstBlazorApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.buildMultiTargeting.FirstBlazorApp.props",
+      "PackagePath": "buildMultiTargeting\\FirstBlazorApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.buildTransitive.FirstBlazorApp.props",
+      "PackagePath": "buildTransitive\\FirstBlazorApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

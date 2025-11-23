@@ -1,0 +1,38 @@
+﻿@inject IPowerService PowerService
+
+<h3>Listes de pouvoirs</h3>
+
+@if (powers == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Nom du pouvoir</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var power in powers)
+            {
+                <tr>
+                    <td>@power.Name</td>
+                    <td>@power.Description</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private IEnumerable<Power>? powers;
+
+    //Services apres
+    protected override async Task OnInitializedAsync()
+    {
+        powers = await PowerService.GetAllAsync();
+    }
+}

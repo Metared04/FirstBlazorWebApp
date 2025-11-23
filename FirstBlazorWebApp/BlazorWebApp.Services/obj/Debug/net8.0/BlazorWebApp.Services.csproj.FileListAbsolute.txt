@@ -1,0 +1,15 @@
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\bin\Debug\net8.0\BlazorWebApp.Services.deps.json
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\bin\Debug\net8.0\BlazorWebApp.Services.dll
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\bin\Debug\net8.0\BlazorWebApp.Services.pdb
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\bin\Debug\net8.0\BlazorWebApp.Models.dll
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\bin\Debug\net8.0\BlazorWebApp.Models.pdb
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\obj\Debug\net8.0\BlazorWebApp.Services.csproj.AssemblyReference.cache
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\obj\Debug\net8.0\BlazorWebApp.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\obj\Debug\net8.0\BlazorWebApp.Services.AssemblyInfoInputs.cache
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\obj\Debug\net8.0\BlazorWebApp.Services.AssemblyInfo.cs
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\obj\Debug\net8.0\BlazorWebApp.Services.csproj.CoreCompileInputs.cache
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\obj\Debug\net8.0\BlazorWe.2A2DA634.Up2Date
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\obj\Debug\net8.0\BlazorWebApp.Services.dll
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\obj\Debug\net8.0\refint\BlazorWebApp.Services.dll
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\obj\Debug\net8.0\BlazorWebApp.Services.pdb
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Services\obj\Debug\net8.0\ref\BlazorWebApp.Services.dll

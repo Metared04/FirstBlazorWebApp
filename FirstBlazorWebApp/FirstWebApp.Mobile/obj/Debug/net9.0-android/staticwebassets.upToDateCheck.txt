@@ -1,0 +1,8 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\index.html
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\FirstWebApp.Mobile\wwwroot\index.html
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\FirstWebApp.Mobile\wwwroot\css\bootstrap\bootstrap.min.css.map
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\FirstWebApp.Mobile\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\FirstWebApp.Mobile\wwwroot\css\app.css

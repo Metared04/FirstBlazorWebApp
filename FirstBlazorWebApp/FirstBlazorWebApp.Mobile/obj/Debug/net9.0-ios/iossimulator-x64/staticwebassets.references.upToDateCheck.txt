@@ -1,0 +1,1 @@
+C:\Users\04's MobilePC\source\repos\BlazorWebApp\FirstBlazorWebApp\BlazorWebApp.Components\obj\Debug\net8.0\staticwebassets.build.json
